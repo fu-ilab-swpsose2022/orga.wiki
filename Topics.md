@@ -1,3 +1,4 @@
 Please, add your ideas.
 
-- Indoor localization via multiple microcontrollers: Multiple MCUs run a small firmware that utilizes sensors to detect movement in a room, and exchange their data. A server then builds a map of these movements and visualizes it. Possible applications include intruder detection. (Valentin)
+- Indoor localization via multiple microcontrollers: Multiple MCUs run a small firmware that utilizes sensors to detect movement in a room, and exchange their data. A server then builds a map of these movements and visualizes it. Possible applications include intruder detection. Using temperature sensors, one could also build heatmaps of rooms. (Valentin)
+- Speaker panic: Multiple MCUs are deployed in a room and can play sounds. The sounds are generated on the individual boards, but which sound they play is given by the person controlling a frontend. One could also automate this, allowing the boards to play tunes on specific times of day. The simplest use case could be an alarm clock. (Valentin)
