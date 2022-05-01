@@ -17,6 +17,8 @@ Hintergrund: Meine Familie und ich trinken sehr gerne Tee. Wäre es nicht toll, 
 Idee: Das gibt es bestimmt schon, jedoch finde ich es persönlich richtig cool. Wenn man auf dem Weg nachhause ist und nur noch paar Minuten braucht oder aber gerade aufgewacht ist, soll sich der Wasserkocher einschalten. Oder aber man entwickelt eine kleine Applikation für das Handy, welche zur Steuerung eines Wasserkochers dient. Das Wasser muss man jedoch immernoch selber nachfüllen. (Kaan)
 Extra: Es gibt Häuser in denen man das Wasser fürs Baden oder Duschen zuerst vorbereiten muss, indem man es erhitzt. Das wäre sogar noch praktischer. (Kaan)
 
+-> Dazu: Wie wäre es mit einem System von Microcontrollern, welche völlig unabhängig den Tee machen könnten? Einer könnte mithilfe von einem Laufband oder irgendeiner anderen Einrichtung den Teebeutel nehmen, ihn in eine Tasse packen, ein anderes könnte Wasser in den Wasserkocher füllen und jenen starten, und ein anderer Microcontroller könnte die beiden zusammenführen und dann am Ende, wenn alles fertig ist und der Tee gezogen ist, den Beutel automatisch entsorgen und einen Ton abgeben, wenn er fertig ist. (Valentin)
+
 - Keyfinder:
 An MCU on the key localizes itself with the help of stations with ultra wide band antennas, which are distributed e.g. at home, and sends that location to the phone. If the key is not at home, a GPS module(not sure about that yet, maybe not energy efficient enough) can be used to get a more general location information.
 As an extension or alternative: We could use multiple MCUs which are located by the stations to create some kind of game concept. (David, Yolanda)
