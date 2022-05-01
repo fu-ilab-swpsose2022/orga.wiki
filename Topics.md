@@ -16,3 +16,7 @@ Idee: Man könnte einen CO2 Messer mit einem Fenster verbinden und immer wenn de
 Hintergrund: Meine Familie und ich trinken sehr gerne Tee. Wäre es nicht toll, wenn man immer heißes Wasser hat, sobald man es braucht?
 Idee: Das gibt es bestimmt schon, jedoch finde ich es persönlich richtig cool. Wenn man auf dem Weg nachhause ist und nur noch paar Minuten braucht oder aber gerade aufgewacht ist, soll sich der Wasserkocher einschalten. Oder aber man entwickelt eine kleine Applikation für das Handy, welche zur Steuerung eines Wasserkochers dient. Das Wasser muss man jedoch immernoch selber nachfüllen. (Kaan)
 Extra: Es gibt Häuser in denen man das Wasser fürs Baden oder Duschen zuerst vorbereiten muss, indem man es erhitzt. Das wäre sogar noch praktischer. (Kaan)
+
+- Keyfinder:
+An MCU on the key localizes itself with the help of stations with ultra wide band antennas, which are distributed e.g. at home, and sends that location to the phone. If the key is not at home, a GPS module can be used to get a more general location information. (not sure about that yet, maybe not energy efficient enough) 
+As an extension or alternative: We could use multiple MCUs which are located by the stations to create some kind of game concept.(David, Yolanda)
