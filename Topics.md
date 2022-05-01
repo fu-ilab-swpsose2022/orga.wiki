@@ -18,5 +18,5 @@ Idee: Das gibt es bestimmt schon, jedoch finde ich es persönlich richtig cool. 
 Extra: Es gibt Häuser in denen man das Wasser fürs Baden oder Duschen zuerst vorbereiten muss, indem man es erhitzt. Das wäre sogar noch praktischer. (Kaan)
 
 - Keyfinder:
-An MCU on the key localizes itself with the help of stations with ultra wide band antennas, which are distributed e.g. at home, and sends that location to the phone. If the key is not at home, a GPS module(not sure about that yet, maybe not energy efficient enough) can be used to get a more general location information. \\
+An MCU on the key localizes itself with the help of stations with ultra wide band antennas, which are distributed e.g. at home, and sends that location to the phone. If the key is not at home, a GPS module(not sure about that yet, maybe not energy efficient enough) can be used to get a more general location information.
 As an extension or alternative: We could use multiple MCUs which are located by the stations to create some kind of game concept.(David, Yolanda)
