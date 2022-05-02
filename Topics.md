@@ -24,4 +24,4 @@ An MCU on the key localizes itself with the help of stations with ultra wide ban
 As an extension or alternative: We could use multiple MCUs which are located by the stations to create some kind of game concept. (David, Yolanda)
 
 - Control the content displayed on a E-Ink Display from remote via P2P Communication: https://github.com/elenaf9/internet-communication-swp/blob/main/docs/ideas/01_digital-fax.md (Elena)
-- Build application for local, on-demand file sharing between a group of peers: https://github.com/elenaf9/internet-communication-swp/blob/main/docs/ideas/02_p2p-file-sharing.md (Not directly an IoT application, but still belongs of the field of internet-communication) (Elena)
+- Build application for local, on-demand file sharing between a group of peers: https://github.com/elenaf9/internet-communication-swp/blob/main/docs/ideas/02_p2p-file-sharing.md (Not directly an IoT application, but still belongs to the field of internet-communication) (Elena)
