@@ -25,3 +25,20 @@ As an extension or alternative: We could use multiple MCUs which are located by 
 
 - Control the content displayed on a E-Ink Display from remote via P2P Communication: https://github.com/elenaf9/internet-communication-swp/blob/main/docs/ideas/01_digital-fax.md (Elena)
 - Build application for local, on-demand file sharing between a group of peers: https://github.com/elenaf9/internet-communication-swp/blob/main/docs/ideas/02_p2p-file-sharing.md (Not directly an IoT application, but still belongs to the field of internet-communication) (Elena)
+
+--- 
+
+
+
+Project | Interested People | Final Groups
+-|-| -
+Room Control | 
+Speaker Panic | 
+Water Your Plants | 
+Silent Sniffer | 
+RIOT support for WebUSB / * | 
+CO2 Regler |
+Automatischer Wasserkocher | 
+Keyfinder | 
+E-Ink Display | Elena
+IPFS | 
