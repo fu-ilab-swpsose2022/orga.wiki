@@ -40,5 +40,5 @@ RIOT support for WebUSB / * |
 CO2 Regler |
 Automatischer Wasserkocher | 
 Keyfinder | 
-E-Ink Display | Elena, Bruno
+E-Ink Display | Elena, Bruno, Leo
 IPFS | 
