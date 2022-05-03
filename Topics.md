@@ -35,7 +35,7 @@ Project | Interested People | Final Groups
 Room Control | 
 Speaker Panic | 
 Water Your Plants | Christian M.
-Silent Sniffer | 
+Silent Sniffer | Valentin
 RIOT support for WebUSB / * | 
 CO2 Regler |
 Automatischer Wasserkocher | 
