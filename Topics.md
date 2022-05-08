@@ -34,7 +34,7 @@ Project | Interested People | Final Groups
 -|-| -
 Room Control | 
 Speaker Panic | 
-Water Your Plants | Christian M. , David, Yolanda, Kaan, Christian S.
+Water Your Plants | Christian M. , David, Yolanda, Kaan, Christian S., Jonas
 Silent Sniffer | Valentin
 RIOT support for WebUSB / * | 
 CO2 Regler |
