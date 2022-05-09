@@ -34,11 +34,12 @@ Project | Interested People | Final Groups
 -|-| -
 Room Control | 
 Speaker Panic | 
-Water Your Plants | Christian M. , David, Yolanda, Kaan, Christian S., Jonas, Valentin
+Water Your Plants 1 | | David, Yolanda, Christian S.
+Water Your Plants 2 | | Valentin, Christian M., Kaan, Jonas
 Silent Sniffer |
 RIOT support for WebUSB / * | 
 CO2 Regler |
 Automatischer Wasserkocher | 
 Keyfinder | 
-E-Ink Display | Elena, Bruno, Leo, Paco
+E-Ink Display | | Elena, Bruno, Leo, Paco
 IPFS | 
